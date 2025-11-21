@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f0f2f5;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #111, #2c3e50);
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 1.8rem;
+      color: #2c3e50;
+    }
+    .projects, .skills-grid, .experience-blocks {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .project-card, .skill-card, .experience-card {
+      background: #fafafa;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .project-card:hover, .skill-card:hover, .experience-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #2c3e50;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.2s ease;
+    }
+    .btn:hover {
+      background: #1b2836;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      margin-top: 40px;
+      color: #666;
+    }
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+      section {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Gilbert Mutua Mutinda</h1>
+    <p>IT Professional | Cybersecurity & Networking | Business Information Technology</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>
+      I am a driven IT professional with a strong foundation in Business Information Technology and hands-on experience in cybersecurity, networking, systems analysis, and software development. I’m passionate about applying technology to enhance business performance and efficiency. I bring excellent problem‑solving skills, sharp attention to detail, strong communication, and the ability to thrive in fast‑paced environments.</p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <ul>
+      <li>Software development (Java, Python)</li>
+      <li>Database management</li>
+      <li>Systems analysis & design</li>
+      <li>Network security fundamentals</li>
+      <li>Vulnerability assessment & basic pen-testing</li>
+      <li>Threat detection & incident response basics</li>
+      <li>SIEM/log analysis</li>
+      <li>Risk assessment & mitigation</li>
+      <li>Network configuration & troubleshooting</li>
+      <li>IP addressing & subnetting</li>
+      <li>LAN/WAN technologies</li>
+      <li>Network monitoring & performance optimization</li>
+      <li>Operating Systems: Windows, Linux, Debian OS</li>
+      <li>Creative thinking & communication skills</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Work Experience</h2>
+    <h3>Monitoring & Evaluation Intern — Ajira Digital (Aug 2025 – Nov 2025)</h3>
+    <ul>
+      <li>Collected, cleaned, and validated training and beneficiary data.</li>
+      <li>Updated dashboards and tracked program indicators.</li>
+      <li>Designed data collection tools and supported data analysis.</li>
+      <li>Prepared weekly progress reports and ensured M&E compliance.</li>
+      <li>Conducted surveys and documented beneficiary insights.</li>
+      <li>Maintained organized digital and physical records.</li>
+    </ul>
+
+    <h3>Industrial Attachment — AgapeTech Enterprise (May 2023 – Aug 2023)</h3>
+    <ul>
+      <li>Installed and maintained WiFi networks.</li>
+      <li>Designed simple to complex network architectures.</li>
+      <li>Implemented network security measures and configured firewalls.</li>
+      <li>Monitored network traffic and identified potential threats.</li>
+      <li>Handled software and hardware maintenance.</li>
+      <li>Supported end-users and maintained secure network environments.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Hypertension Management Mobile App</h3>
+        <p>Designed and developed a responsive mobile application for hypertension patients, featuring user registration, payment models, push notifications, and data tracking.</p>
+      </div>
+      <div class="project-card">
+        <h3>Bus Booking Website</h3>
+        <p>Developed a responsive bus booking platform with secure payment integration, optimized performance, and a seamless user experience.</p>
+      </div>
+      <div class="project-card">
+        <h3>Network Design & Security Implementation</h3>
+        <p>Created various network designs, implemented network security measures, configured firewalls, and monitored traffic for threat detection.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Email: gilbertmutua18@gmail.com</p>
+    <p>Phone: (+254) 0703828872 / 0783719117</p>
+  </section>
+
+    <section>
+    <h2>Download CV</h2>
+    <a href="/mnt/data/My CV A20.pdf" download style="padding: 10px 20px; background: #111; color: white; border-radius: 8px; text-decoration: none;">Download My CV</a>
+  </section>
+
+  <section>
+    <h2>Referees</h2>
+    <a class="btn" href="#referees">View Referees</a>
+    <div id="referees" style="margin-top:20px;">
+      <div class="experience-blocks">
+        <div class="experience-card">
+          <h3>Ms. Janet Alwanga Anyona</h3>
+          <p>M&E Supervisor, Ajira Digital</p>
+          <p>Tel: 0700081656</p>
+          <p>Email: alwanga.janet1@gmail.com</p>
+        </div>
+        <div class="experience-card">
+          <h3>Dr. Anthony Mbuki Maina</h3>
+          <p>Lecturer, Dedan Kimathi University</p>
+          <p>Tel: 0721864813</p>
+          <p>Email: anthony.maina@dkut.ac.ke</p>
+        </div>
+        <div class="experience-card">
+          <h3>Mr. David Muriithi</h3>
+          <p>HR Manager, AgapeTech Enterprise</p>
+          <p>Tel: 0708011944</p>
+          <p>Email: daudiagtech@gmail.com</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Your Name. All rights reserved.
+  </footer>
+</body>
+</html>
